@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 261,
-    "timeDay": 0,
-    "timeWeek": 248,
-    "timeMonth": 244,
-    "timeYear": 261,
+    "time": 265,
+    "timeDay": 377,
+    "timeWeek": 266,
+    "timeMonth": 249,
+    "timeYear": 265,
     "dailyMinutesDown": {}
   },
   {
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 442,
-    "timeDay": 0,
-    "timeWeek": 485,
-    "timeMonth": 434,
-    "timeYear": 442,
+    "time": 447,
+    "timeDay": 580,
+    "timeWeek": 499,
+    "timeMonth": 439,
+    "timeYear": 447,
     "dailyMinutesDown": {}
   },
   {
@@ -46,11 +46,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 203,
-    "timeDay": 0,
-    "timeWeek": 202,
-    "timeMonth": 197,
-    "timeYear": 203,
+    "time": 204,
+    "timeDay": 251,
+    "timeWeek": 209,
+    "timeMonth": 198,
+    "timeYear": 204,
     "dailyMinutesDown": {}
   },
   {
@@ -59,14 +59,14 @@
     "icon": "https://raw.githubusercontent.com/lycantyr/festisyn-statut/master/assets/festisyn.png",
     "slug": "mise-a-jour-de-nuit",
     "status": "down",
-    "uptime": "67.37%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "70.00%",
-    "uptimeMonth": "65.89%",
-    "uptimeYear": "67.37%",
+    "uptime": "67.08%",
+    "uptimeDay": "86.29%",
+    "uptimeWeek": "68.04%",
+    "uptimeMonth": "65.44%",
+    "uptimeYear": "67.08%",
     "time": 230,
-    "timeDay": 287,
-    "timeWeek": 193,
+    "timeDay": 255,
+    "timeWeek": 196,
     "timeMonth": 229,
     "timeYear": 230,
     "dailyMinutesDown": {
@@ -82,7 +82,8 @@
       "2026-11-29": 877,
       "2026-12-14": 623,
       "2026-12-13": 1440,
-      "2026-12-12": 961
+      "2026-12-12": 961,
+      "2026-12-15": 197
     }
   }
 ]
