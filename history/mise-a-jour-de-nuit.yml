@@ -1,7 +1,7 @@
 url: https://festisyn.com/healthz/nuit
-status: up
-code: 200
-responseTime: 210
-lastUpdated: 2026-12-25T02:51:48.629Z
+status: degraded
+code: 502
+responseTime: 15216
+lastUpdated: 2026-12-25T23:50:53.723Z
 startTime: 2026-11-13T19:16:19.660Z
 generator: Upptime <https://github.com/upptime/upptime>
