@@ -5,18 +5,19 @@
     "icon": "https://raw.githubusercontent.com/lycantyr/festisyn-statut/master/assets/festisyn.png",
     "slug": "festisyn-com",
     "status": "degraded",
-    "uptime": "99.99%",
-    "uptimeDay": "99.79%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.99%",
-    "time": 608,
-    "timeDay": 7754,
-    "timeWeek": 2217,
-    "timeMonth": 754,
-    "timeYear": 608,
+    "uptime": "99.58%",
+    "uptimeDay": "82.06%",
+    "uptimeWeek": "97.44%",
+    "uptimeMonth": "99.41%",
+    "uptimeYear": "99.58%",
+    "time": 924,
+    "timeDay": 15170,
+    "timeWeek": 4084,
+    "timeMonth": 1203,
+    "timeYear": 924,
     "dailyMinutesDown": {
-      "2026-12-25": 3
+      "2026-12-26": 246,
+      "2026-12-25": 12
     }
   },
   {
@@ -25,18 +26,19 @@
     "icon": "https://raw.githubusercontent.com/lycantyr/festisyn-statut/master/assets/festisyn.png",
     "slug": "carte-et-recherche",
     "status": "degraded",
-    "uptime": "100.00%",
-    "uptimeDay": "99.86%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 1352,
-    "timeDay": 7699,
-    "timeWeek": 4597,
-    "timeMonth": 1732,
-    "timeYear": 1352,
+    "uptime": "99.58%",
+    "uptimeDay": "82.13%",
+    "uptimeWeek": "97.45%",
+    "uptimeMonth": "99.41%",
+    "uptimeYear": "99.58%",
+    "time": 1658,
+    "timeDay": 15172,
+    "timeWeek": 6111,
+    "timeMonth": 2151,
+    "timeYear": 1658,
     "dailyMinutesDown": {
-      "2026-12-25": 2
+      "2026-12-26": 246,
+      "2026-12-25": 11
     }
   },
   {
@@ -45,18 +47,19 @@
     "icon": "https://raw.githubusercontent.com/lycantyr/festisyn-statut/master/assets/festisyn.png",
     "slug": "connexion-et-comptes",
     "status": "degraded",
-    "uptime": "100.00%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 548,
-    "timeDay": 7694,
-    "timeWeek": 2083,
-    "timeMonth": 688,
-    "timeYear": 548,
+    "uptime": "99.58%",
+    "uptimeDay": "82.19%",
+    "uptimeWeek": "97.46%",
+    "uptimeMonth": "99.41%",
+    "uptimeYear": "99.58%",
+    "time": 873,
+    "timeDay": 15187,
+    "timeWeek": 3955,
+    "timeMonth": 1140,
+    "timeYear": 873,
     "dailyMinutesDown": {
-      "2026-12-25": 1
+      "2026-12-26": 246,
+      "2026-12-25": 10
     }
   },
   {
@@ -65,16 +68,16 @@
     "icon": "https://raw.githubusercontent.com/lycantyr/festisyn-statut/master/assets/festisyn.png",
     "slug": "mise-a-jour-de-nuit",
     "status": "degraded",
-    "uptime": "57.13%",
-    "uptimeDay": "99.99%",
+    "uptime": "56.89%",
+    "uptimeDay": "82.26%",
     "uptimeWeek": "38.22%",
-    "uptimeMonth": "61.15%",
-    "uptimeYear": "57.13%",
-    "time": 518,
-    "timeDay": 7713,
-    "timeWeek": 1863,
-    "timeMonth": 645,
-    "timeYear": 518,
+    "uptimeMonth": "60.56%",
+    "uptimeYear": "56.89%",
+    "time": 805,
+    "timeDay": 15185,
+    "timeWeek": 3530,
+    "timeMonth": 1037,
+    "timeYear": 805,
     "dailyMinutesDown": {
       "2026-11-23": 682,
       "2026-11-22": 1440,
@@ -98,7 +101,8 @@
       "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 563,
-      "2026-12-25": 0
+      "2026-12-26": 246,
+      "2026-12-25": 9
     }
   }
 ]
